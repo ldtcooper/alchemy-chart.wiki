@@ -22,7 +22,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-NB: data_text is where the actual data is stored
+**NB:** data_text is where the actual data is stored
 
 ***
 
@@ -46,4 +46,4 @@ NB: data_text is where the actual data is stored
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-NB: sharee_id is the user with whom the chart has been shared
+**NB:** sharee_id is the user with whom the chart has been shared
