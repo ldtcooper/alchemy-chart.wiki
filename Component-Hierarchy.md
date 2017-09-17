@@ -41,6 +41,13 @@
     * `DatasetList`
       * `DatasetListElement`
 
+## UploadData
+  * `DataUploadContainer`
+  * Route: `/dataset/new`
+  * Components:
+    * `DataUploadField` - Drag files in
+    * `DataUploadLink` - Search computer for files
+
 ## Charts
 * `ChartListContiner`
   * Route: `/charts`
@@ -49,4 +56,43 @@
     * `ChartList`
       * `ChartListElement`
 
+## ViewOneChart
+  * `ChartContainer`
+    * Route: `charts/:id`
+    * State: `currentChart`
+    * Components:
+      * `ChartView`
+      * `Tooltip` - Pops up on mouseover to show data details
+
 ## NewChart
+* `NewChartContainer`
+  * Route: `chart/new`
+  * State: `entities.currentChart`
+  * Components:
+    * `DataSelect`
+    * `AxesChoice`
+      * `AvaliableAxes`
+      * `ChosenAxes`
+        * `XAxis`
+        * `YAxes`
+    * `ChartView`
+    * `ChartOptions`
+      * `Title`
+      * `Type`
+      * `Sort`
+    * `SaveButton`
+
+## Session
+* `SessionContainer`
+  * Route: `/`, `signup` - Default screen if not logged in
+  * State: `session`, `errors.signup`
+  * `SessionForm`
+
+## Share
+  * `ShareChartContainer`
+    * Route: `/charts/share/:id`
+    * State: `entities.currentChart`
+    * Components:
+      * `ShareForm`
+        * `UserSelect`
+        * `ShareButton`
