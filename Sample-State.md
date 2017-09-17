@@ -41,6 +41,7 @@
       id: 2,
       title: "US GDP"
       data: "a potentially very long TSV, CSV, or JSON string",
+      dataType: "JSON",
       type: "circle",
       sort: "x-axis-asc"
     }
