@@ -37,7 +37,7 @@
       }
     }
     // for chart viewing or editing
-    current_chart: {
+    currentChart: {
       id: 2,
       title: "US GDP"
       data: "a potentially very long TSV, CSV, or JSON string",
