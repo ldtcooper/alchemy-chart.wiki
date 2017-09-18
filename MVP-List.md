@@ -1,6 +1,6 @@
 # MVP List
 
-Alchemy Charts is a data visualization application based on Chartio that allows users to import, visualize, and share data.
+Alchemy Chart is a data visualization application based on Chartio that allows users to import, visualize, and share data.
 
 ## 1. New account creation, login, and guest/demo login
 
