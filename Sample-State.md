@@ -37,15 +37,15 @@
       }
     }
     usersSearchResults: {
-      1: {
+      'ldtcooper': {
         id: 1,
         username: 'ldtcooper'
       },
-      2: {
+      'BudgetMan123': {
         id: 2,
         username: 'BudgetMan123'
       },
-      3: {
+      'other_user': {
         id: 3,
         username: 'other_user'
       }
