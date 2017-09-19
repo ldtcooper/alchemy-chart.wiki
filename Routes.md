@@ -27,10 +27,10 @@
 
 ## Frontend Routes
 * `/` - Redirects to dataset view for logged in users -- otherwise renders login page
-* `signup`
+* `/signup`
 * `/datasets` - dataset view
-* `datasets/new` - add new dataset
-* `charts/new` - add new chart
+* `/datasets/new` - add new dataset
+* `/charts/new` - add new chart
 * `/charts` - view all current user's charts
 * `/charts/:id` - view specific chart
-* `charts/share/:id` - share specific chart
+* `/charts/:id/share` - share specific chart
