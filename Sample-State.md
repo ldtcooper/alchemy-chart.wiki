@@ -36,12 +36,25 @@
         creator: "BudgetMan123"
       }
     }
+    usersSearchResults: {
+      1: {
+        id: 1,
+        username: 'ldtcooper'
+      },
+      2: {
+        id: 2,
+        username: 'BudgetMan123'
+      },
+      3: {
+        id: 3,
+        username: 'other_user'
+      }
+    }
     // for chart viewing or editing
-    currentChart: {
+    current_chart: {
       id: 2,
       title: "US GDP"
       data: "a potentially very long TSV, CSV, or JSON string",
-      dataType: "JSON",
       type: "circle",
       sort: "x-axis-asc"
     }
