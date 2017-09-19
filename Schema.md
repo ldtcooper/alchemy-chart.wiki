@@ -18,7 +18,7 @@
 | owner_id | integer | not null, foreign key, indexed |
 | dataset_name | string | not null, unique for user, indexed |
 | data_type | string | not null; can only be TSV, CSV, or JSON |
-| data_text | text | not_null |
+| data_text | jsonb | not_null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
