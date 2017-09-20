@@ -10,9 +10,15 @@
 
 ## Header
 * `LogoLink` - Logo contains link to homepage
-* `SessionButtonsContainer`
-  * `SessionButtons`
-    * State: `session`
+* `SessionFormContainer`
+  * `SessionForm`
+    * State: `session`, `errors.session`
+    * Routes: Shows login form on `/`, otherwise shows logout
+    * Components:
+      * `UsernameField`
+      * `PasswordField`
+      * `LoginButton`
+      * `LogoutButton` - only if logged in
 
 ## NavBar
 * `NavButtonContainer`
@@ -81,12 +87,6 @@
       * `Type`
       * `Sort`
     * `SaveButton`
-
-## Session
-* `SessionContainer`
-  * Route: `/`, `signup` - Default screen if not logged in
-  * State: `session`, `errors.signup`
-  * `SessionForm`
 
 ## Share
   * `ShareChartContainer`
